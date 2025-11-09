@@ -1,0 +1,6 @@
+## This file is for reference only.
+## Create a local.properties file in the root directory (same level as build.gradle.kts)
+## and add your actual API key there.
+
+# Google Maps API Key
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
