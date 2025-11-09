@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme - Force Light theme even at night -->
+    <style name="Base.Theme.MediBase" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Use light theme colors even at night -->
+    </style>
+</resources>

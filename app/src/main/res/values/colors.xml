@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material3 Colors -->
+    <color name="primary">#1F51BA</color>
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="primaryContainer">#DCDFF5</color>
+    <color name="onPrimaryContainer">#000D4E</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="onSecondary">#000000</color>
+    <color name="secondaryContainer">#B3F2EA</color>
+    <color name="onSecondaryContainer">#004A45</color>
+    <color name="tertiary">#6750A4</color>
+    <color name="onTertiary">#FFFFFF</color>
+    <color name="tertiaryContainer">#EADDFF</color>
+    <color name="onTertiaryContainer">#21005D</color>
+    <color name="error">#B00020</color>
+    <color name="errorContainer">#F9DEDC</color>
+    <color name="onError">#FFFFFF</color>
+    <color name="onErrorContainer">#410E0B</color>
+    <color name="background">#FFFFFF</color>
+    <color name="onBackground">#000000</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="onSurface">#000000</color>
+    <color name="surfaceVariant">#E7E0EC</color>
+    <color name="onSurfaceVariant">#49454E</color>
+    
+    <!-- Legacy colors for compatibility -->
+    <color name="primary_variant">#0D47A1</color>
+    <color name="secondary_variant">#018786</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_background">#000000</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Additional colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#BDBDBD</color>
+    <color name="gray_dark">#616161</color>
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#2196F3</color>
+</resources>

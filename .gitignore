@@ -1,0 +1,56 @@
+# Gradle files
+.gradle/
+build/
+*.iml
+
+# Android Studio
+.idea/
+*.iws
+*.iml
+*.ipr
+*.apk
+*.ap_
+*.dex
+
+# Local configuration file
+local.properties
+
+# Proguard/R8
+proguard/
+proguard-rules.pro
+
+# Keystore files
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Google Services
+google-services.json
+
+# API Keys and sensitive data
+*.key
+*.pem
+*.p8
+.env
+.env.local
+secrets.properties
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated files
+*.class
+*.jar
+
+# IDE specific files
+.vscode/
+.settings/
+.project
+.classpath
